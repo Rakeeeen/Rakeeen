@@ -2,6 +2,7 @@ import { lazy } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { SettingsProvider } from '@/data/Settings';
 import { SiteContentProvider } from '@/data/SiteContent';
+import { CursorPreferenceProvider } from '@/app/CursorPreferenceProvider';
 import { DocumentSync } from '@/app/DocumentSync';
 import { MainLayout } from '@/app/MainLayout';
 import { OnlineGuard } from '@/app/OnlineGuard';
@@ -32,24 +33,26 @@ export default function App() {
     <LangProvider>
       <SiteContentProvider>
         <SettingsProvider>
-          <OnlineGuard>
-            <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-              <ScrollToTop />
-              <DocumentSync />
-              <Routes>
-                <Route element={<MainLayout />}>
-                  <Route path="/" element={<Home />} />
-                  <Route path="/projects" element={<Projects />} />
-                  <Route path="/project/:id" element={<ProjectDetail />} />
-                  <Route path="/about" element={<About />} />
-                  <Route path="/workflow" element={<Workflow />} />
-                  <Route path="/contact" element={<Contact />} />
-                  {WorkflowAdmin && <Route path="/admin/workflow" element={<WorkflowAdmin />} />}
-                </Route>
-                <Route path="*" element={<NotFound />} />
-              </Routes>
-            </BrowserRouter>
-          </OnlineGuard>
+          <CursorPreferenceProvider>
+            <OnlineGuard>
+              <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+                <ScrollToTop />
+                <DocumentSync />
+                <Routes>
+                  <Route element={<MainLayout />}>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/projects" element={<Projects />} />
+                    <Route path="/project/:id" element={<ProjectDetail />} />
+                    <Route path="/about" element={<About />} />
+                    <Route path="/workflow" element={<Workflow />} />
+                    <Route path="/contact" element={<Contact />} />
+                    {WorkflowAdmin && <Route path="/admin/workflow" element={<WorkflowAdmin />} />}
+                  </Route>
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </BrowserRouter>
+            </OnlineGuard>
+          </CursorPreferenceProvider>
         </SettingsProvider>
       </SiteContentProvider>
     </LangProvider>

@@ -46,10 +46,10 @@ body::after {
   background-size: 256px 256px;
 }
 
-/* Small labels, kickers and numbers are set in Geist Mono. */
+/* Small labels and kickers: numbers in Geist Mono, words in General Sans. */
 .mono { font-family: var(--font-mono), monospace; }
 
-/* Arabic text takes Thmanyah; numbers and labels in Latin type keep Geist Mono. */
+/* Arabic text takes Thmanyah Serif Text; numbers keep Geist Mono. */
 :lang(ar), [dir='rtl'] {
   font-family: var(--font-arabic), sans-serif;
 }

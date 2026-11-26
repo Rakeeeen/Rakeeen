@@ -5,6 +5,6 @@
  */
 export const fontsReady = (): Promise<void> => {
   if (!document.fonts) return Promise.resolve();
-  const faces = ['800 1em "General Sans"', '500 1em "General Sans"', '400 1em "General Sans"', '500 1em "Geist Mono"'];
-  return Promise.allSettled(faces.map((face) => document.fonts.load(face))).then(() => undefined);
+  const faces = ['800 1em "General Sans"', '500 1em "General Sans"', '400 1em "General Sans"', '500 1em "Geist Mono Digits"'];
+  return Promise.allSettled(faces.map((face) => document.fonts.load(face, face.includes('Digits') ? '0' : undefined))).then(() => undefined);
 };

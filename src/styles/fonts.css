@@ -1,7 +1,10 @@
-/* Thmanyah Sans, the Arabic face, served from this site (subset to Arabic, Latin and punctuation).
-   General Sans and Geist Mono are linked from index.html. A weight is fetched only when used. */
-@font-face { font-family: 'Thmanyah'; font-weight: 300; font-display: swap; src: url('/fonts/thmanyah/thmanyah-300.woff2') format('woff2'); }
-@font-face { font-family: 'Thmanyah'; font-weight: 400; font-display: swap; src: url('/fonts/thmanyah/thmanyah-400.woff2') format('woff2'); }
-@font-face { font-family: 'Thmanyah'; font-weight: 500; font-display: swap; src: url('/fonts/thmanyah/thmanyah-500.woff2') format('woff2'); }
-@font-face { font-family: 'Thmanyah'; font-weight: 700; font-display: swap; src: url('/fonts/thmanyah/thmanyah-700.woff2') format('woff2'); }
-@font-face { font-family: 'Thmanyah'; font-weight: 900; font-display: swap; src: url('/fonts/thmanyah/thmanyah-900.woff2') format('woff2'); }
+/* Thmanyah Serif Text, the Arabic face, served from this site. General Sans is linked from index.html.
+   A weight is fetched only when used. */
+@font-face { font-family: 'Thmanyah Serif Text'; font-weight: 300; font-display: swap; src: url('/fonts/thmanyah-serif/thmanyah-serif-300.woff') format('woff'); }
+@font-face { font-family: 'Thmanyah Serif Text'; font-weight: 400; font-display: swap; src: url('/fonts/thmanyah-serif/thmanyah-serif-400.woff') format('woff'); }
+@font-face { font-family: 'Thmanyah Serif Text'; font-weight: 500; font-display: swap; src: url('/fonts/thmanyah-serif/thmanyah-serif-500.woff') format('woff'); }
+@font-face { font-family: 'Thmanyah Serif Text'; font-weight: 700; font-display: swap; src: url('/fonts/thmanyah-serif/thmanyah-serif-700.woff') format('woff'); }
+@font-face { font-family: 'Thmanyah Serif Text'; font-weight: 900; font-display: swap; src: url('/fonts/thmanyah-serif/thmanyah-serif-900.woff') format('woff'); }
+/* Geist Mono draws numbers only: the unicode-range keeps every letter in General Sans / Thmanyah. */
+@font-face { font-family: "Geist Mono Digits"; src: url("/fonts/thmanyah-serif/geist-mono-500.woff2") format("woff2"); font-weight: 100 500; font-display: swap; unicode-range: U+0030-0039, U+0025; }
+@font-face { font-family: "Geist Mono Digits"; src: url("/fonts/thmanyah-serif/geist-mono-700.woff2") format("woff2"); font-weight: 600 900; font-display: swap; unicode-range: U+0030-0039, U+0025; }

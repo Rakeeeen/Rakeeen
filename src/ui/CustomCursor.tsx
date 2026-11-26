@@ -1,5 +1,5 @@
-import { useRef } from 'react';
-import { useSettings } from '@/data/Settings';
+import { useContext, useRef } from 'react';
+import { CursorPreference } from '@/ui/cursorPreference';
 import { useCustomCursor } from '@/ui/useCustomCursor';
 
 // A soft arrow: its body and its paper outline both have round joins, like the buttons.
@@ -20,7 +20,4 @@ const CursorLayer = () => {
 };
 
 /** The pointer the site draws on desktop, when the visitor has not turned it off. */
-export const CustomCursor = () => {
-  const { showCursor } = useSettings();
-  return showCursor ? <CursorLayer /> : null;
-};
+export const CustomCursor = () => (useContext(CursorPreference) ? <CursorLayer /> : null);
