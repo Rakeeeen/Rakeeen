@@ -11,26 +11,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://rakeeeen.com/project/alhayat-app</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rakeeeen.com/project/private-revenue-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rakeeeen.com/project/tamam-ondemand</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rakeeeen.com/project/wiqaa-system</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://rakeeeen.com/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
